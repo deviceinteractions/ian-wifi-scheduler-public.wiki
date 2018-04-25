@@ -1,6 +1,6 @@
 ## Welcome to the IAN WiFi Scheduler Wiki!
 
-### Here you will find FAQs and information for using the Scheduler
+### Here you will find information for using the Scheduler
 - Device Features
 - Electrical Specs
 - Network Specs
