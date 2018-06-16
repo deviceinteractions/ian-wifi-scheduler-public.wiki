@@ -20,4 +20,4 @@
 - The Scheduler needs a Mains Power Supply and an Internet Connected WiFi Network to work
 - It is very easy to wire up and has a simple Setup Process with an intuitive user interface accessible from PCs and Smartphones over WiFi
 - Electrical Equipment like Lights, Pumps, Motors, Fans, Heaters, Signboards, Streetlights, etc. can be connected to the Scheduler via its Control Channels
-![IAN WiFi Scheduler](http://device-interactions.com/images/IAN.png)
+![IAN WiFi Scheduler](http://device-interactions.com/images/ian-top2.jpg)
