@@ -2,7 +2,7 @@
 
 ## Welcome to the IAN WiFi Scheduler Wiki!
 
-### Here you will find information for using the Scheduler
+### This will help you with the IAN WiFi Scheduler
 - Device Features
 - Electrical Specs
 - Network Specs
@@ -16,8 +16,8 @@
 
 
 ## Introduction
-- The IAN WiFi Scheduler is a standalone Electrical Automation device that uses available WiFi hotspots to sync with World Clocks and accordingly schedule the functioning of the connected Equipment.
+- The IAN WiFi Scheduler is a standalone Electrical Automation switch that uses available WiFi Networks to sync with World Clocks and accordingly schedule the connected Electrical Equipment.
 - The Scheduler needs a Mains Power Supply and an Internet Connected WiFi Network to work
-- It is very easy to wire up and has a simple setup process with an intuitive user interface accessible from PCs and Smartphones
-- Electrical Equipment like Lights, Pumps, Motors, Fans, Heaters, etc. can be connected to the Scheduler via the 2 Relay Channels
+- It is very easy to wire up and has a simple Setup Process with an intuitive user interface accessible from PCs and Smartphones over WiFi
+- Electrical Equipment like Lights, Pumps, Motors, Fans, Heaters, Signboards, Streetlights, etc. can be connected to the Scheduler via its Control Channels
 ![IAN WiFi Scheduler](http://device-interactions.com/images/IAN.png)
